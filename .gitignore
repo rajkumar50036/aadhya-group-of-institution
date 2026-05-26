@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.imported-aadhya-repo/
+.env
+.env.*
+*.log
