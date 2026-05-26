@@ -22,7 +22,7 @@ const intermediatePrograms = [
   "BiPC + NEET / EAPCET",
   "MEC + CA Foundation / CMA / CLAT",
   "CEC + CLAT / IPMAT / CUET",
-  "ACE + Next Gen Program"
+  "ACE - Accounts, Commerce and Economics + Next Gen Program"
 ];
 
 const degreePrograms = [
@@ -38,6 +38,7 @@ const courses = [
   ["MPC Intensive", "2 Years", "Maths, Physics, Chemistry, IIT-JEE and EAPCET preparation", "Engineering, research, technology and analytics"],
   ["BiPC Medical", "2 Years", "Biology, Physics, Chemistry, NEET and EAPCET preparation", "Medicine, pharmacy, life sciences and healthcare"],
   ["Commerce Edge", "2 Years", "MEC/CEC with CA Foundation, CMA, CLAT, IPMAT and CUET", "Finance, law, management and public policy"],
+  ["ACE Program", "2 Years", "Accounts, Commerce, Economics and next generation business skills", "Accounting, commerce, entrepreneurship, banking and business careers"],
   ["B.Com Programs", "3 Years", "General, Computer Applications, Honors and Taxation", "Accounting, banking, taxation and commerce careers"],
   ["BBA Program", "3 Years", "Management, entrepreneurship, marketing and business analytics", "Management, startups, consulting and operations"],
   ["BCA Program", "3 Years", "Programming, databases, web technology and computer applications", "Software, IT services, data and product roles"]
